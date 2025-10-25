@@ -1,0 +1,813 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    background-color: #0F0F0F;
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 23px;
+    width: 100%;
+}
+
+.leftNav{
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.leftNav > img:nth-child(1){
+    width: 19%;
+}
+
+.leftNav > img:nth-child(2){
+    width: 95px;
+    cursor: pointer;
+}
+
+.centerNav{
+    display: flex;
+    justify-content: center;
+    width: 60%;
+}
+
+.centerNav > input{
+    width: 72%;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    background: #121212;
+    border: 1px solid #303030;
+    padding: 11px 15px;
+    color: white;
+    font-size: 15px;
+}
+.centerNav > input:focus{
+    
+    outline: 1px solid rgb(71, 136, 240);
+}
+
+.centerNav > img:nth-child(2){
+    background-color:  #222222;
+    width: 60px;
+    height: 40px;
+    padding: 0px 17px;
+    border: 1px solid #303030;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.centerNav > img:nth-child(3){
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    margin-left: 15px;
+    background-color: #222222;
+    border-radius: 50%;
+    padding: 0px 5px;
+}
+
+.rightNav{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.rightNav > img:nth-child(1){
+    display: none;
+}
+.rightNav > img:nth-child(2){
+    display: none;
+}
+.rightNav > img:nth-child(3){
+    width: 30px;
+    cursor: pointer;
+}
+.rightNav > img:nth-child(4){
+    width: 27px;
+    cursor: pointer;
+}
+
+.rightNav > img:nth-child(5){
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.premium{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-family: Roboto;
+    margin-bottom: 30px;
+}
+
+.part1{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+.part1 > img{
+    width: 75%;
+}
+.part1 > h2{
+    width: 60%;
+    font-size: 25px;
+    font-weight: 350;
+    opacity: 0.7;
+}
+
+.part2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    text-align: center;
+}
+.part2 > button{
+    width: 30%;
+    height: 35px;
+    border-radius: 20px;
+    background-color: #3ea6ff;
+    border: 1px solid rgb(28, 141, 247);
+    font-size: 15px;
+    cursor: pointer;
+}
+.part2 > p:nth-child(2){
+    width: 57%;
+    font-size: 19px;
+    font-weight: 300;
+}
+.part2 > p:nth-child(3){
+    font-size: 13px;
+}
+.part2 > span{
+    font-size: 13px;
+    color: #76c4ff;
+    cursor: pointer;
+
+}
+.annual{
+    font-size: 13px;
+    color: #76c4ff;
+    cursor: pointer;
+}
+
+.features{
+    width: 100%;
+    height: 45%;
+    padding-top: 40px;
+    background-color: #0F0F0F;
+    display: flex;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    gap: 50px;
+    font-family:  Roboto;
+}
+
+.feature1{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.feature2{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.feature3{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 10px; */
+}
+
+.feature1 > img{
+    width: 50px;
+    height: 50px;
+}
+.feature2 > img{
+    width: 50px;
+    height: 50px;
+}
+.feature3 > img{
+    width: 50px;
+    height: 50px;
+}
+
+.feature1 > h2{
+    width: 90%;
+    font-size: 25px;
+    font-weight: 400;
+}
+.feature2 > h2{
+    width: 90%;
+    font-size: 25px;
+    font-weight: 400;
+}
+.feature3 > h2{
+    width: 85%;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.feature1 > p{
+    width: 90%;
+    font-size: 15px;
+    font-weight: 300;
+}
+.feature2 > p{
+    width: 90%;
+    font-size: 15px;
+    font-weight: 300;
+}
+.feature3 > p{
+    width: 90%;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.bg1{
+    background-image: url(assets/bg1.jpeg);
+    height: 63%;
+    background-size: cover;
+}
+.bg1text{
+    padding-top: 130px;
+    padding-left: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.bg1text > h2{
+    color: white;
+    font-family: Roboto;
+    font-size: 32px;
+    font-weight: 250;
+}
+.bg1text > p{
+    width: 63%;
+    color: white;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 300;
+    text-align: justify;
+}
+.bg2{
+    background-image: url(assets/bg2.jpeg);
+    height: 63%;
+    background-size: cover;
+}
+.bg2text{
+    padding-top: 130px;
+    padding-left: 295px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.bg2text> h2{
+    color: white;
+    font-family: Roboto;
+    font-size: 32px;
+    font-weight: 250;
+}
+.bg2text> p{
+    width: 30%;
+    color: white;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 300;
+}
+.bg3{
+    background-image: url(assets/bg3.jpeg);
+    height: 63%;
+    background-size: cover;
+}
+.bg3text{
+    padding-top: 130px;
+    padding-left: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.bg3text > h2{
+    color: white;
+    font-family: Roboto;
+    font-size: 32px;
+    font-weight: 250;
+}
+.bg3text > p{
+    width: 60%;
+    color: white;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 300;
+}
+.bg4{
+    background-image: url(assets/bg4.jpeg);
+    height: 63%;
+    background-size: cover;
+}
+.bg4text{
+    padding-top: 95px;
+    padding-left: 295px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.bg4text > h2{
+    color: white;
+    font-family: Roboto;
+    font-size: 32px;
+    font-weight: 250;
+}
+.bg4text > p{
+    width: 37%;
+    color: white;
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 300;
+}
+.faq{
+    width: 100%;
+    height: 70%;
+    background-color: #0F0F0F;
+    color: white;
+    font-family: Roboto;
+}
+.content{
+    width: 50%;
+    margin-left: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 70px;
+    
+}
+.question{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0px;
+}
+hr{
+    
+    border: 0.5px solid #303030;
+}
+.heading > h2{
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.faq > p{
+    font-size: 15px;
+    margin-left: 25%;
+    margin-top: 50px;
+}
+.faq > p > span{
+    color: #76c4ff;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 319px) {
+    .navbar {
+        z-index: 999;
+    }
+    .centerNav{
+        display: none;
+    }
+    .leftNav {
+        gap: 20px;
+    }
+    .rightNav > img:nth-child(4) {
+        display: none;
+    }
+    .premium {
+        height: 600px;
+        margin-bottom: 0;
+    }
+    .part1{
+        margin-top: 0;
+    }
+    .part1 > img {
+        width: 95%;
+    }
+    .part1 > h2 {
+        width: 95%;
+        flex-wrap: wrap;
+    }
+    .part2 > button {
+        width: 70%;
+        font-weight: 550;
+    }
+    .part2 > p:nth-child(2) {
+        margin-top: 15px;
+        width: 95%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .features {
+        width: 100%;
+        height: 110%;
+        padding-top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .feature1, .feature2, .feature3{
+        width: 100%;
+        
+    }
+    .feature1 > img, .feature2 > img, .feature3 > img {
+        width: 75px;
+        height: 75px;
+    }
+    .feature1 > h2, .feature2 > h2, .feature3 > h2 {
+        font-size: 30px;
+        font-weight: 300;
+    }
+    .feature1 > p, .feature2 > p, .feature3 > p {
+        width: 90%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .bg1, .bg2, .bg3, .bg4 {
+        position: relative;
+        height: 30%;
+        background-position: center;
+    }
+    .bg1text, .bg2text, .bg3text{
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg4text {
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg1text > p, .bg2text > p, .bg3text > p, .bg4text > p {
+        width: 90%;
+        font-family: Roboto;
+        font-size: 17px;
+        font-weight: 100;
+        line-height: 23px;
+        opacity: 0.8;
+    }
+    .faq {
+        height: 570px;
+    }
+    .content {
+        width: 75%;
+        margin-left: 12.5%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 70px;
+    }
+    .faq > p {
+        width: 50%;
+        margin-left: 12.5%;
+    }
+}
+@media screen and (min-width: 320px) and (max-width: 480px){
+    .navbar {
+        z-index: 999;
+    }
+    .centerNav{
+        display: none;
+    }
+    .leftNav {
+        gap: 20px;
+    }
+    .premium {
+        height: 600px;
+        margin-bottom: 0;
+    }
+    .part1{
+        margin-top: 0;
+    }
+    .part1 > img {
+        width: 95%;
+    }
+    .part1 > h2 {
+        width: 95%;
+        flex-wrap: wrap;
+    }
+    .part2 > button {
+        width: 50%;
+        font-weight: 550;
+    }
+    .part2 > p:nth-child(2) {
+        margin-top: 15px;
+        width: 95%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .features {
+        width: 100%;
+        height: 110%;
+        padding-top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .feature1, .feature2, .feature3{
+        width: 100%;
+        
+    }
+    .feature1 > img, .feature2 > img, .feature3 > img {
+        width: 75px;
+        height: 75px;
+    }
+    .feature1 > h2, .feature2 > h2, .feature3 > h2 {
+        font-size: 30px;
+        font-weight: 300;
+    }
+    .feature1 > p, .feature2 > p, .feature3 > p {
+        width: 90%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .bg1, .bg2, .bg3, .bg4 {
+        position: relative;
+        height: 30%;
+        background-position: center;
+    }
+    .bg1text, .bg2text, .bg3text{
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg4text {
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg1text > p, .bg2text > p, .bg3text > p, .bg4text > p {
+        width: 90%;
+        font-family: Roboto;
+        font-size: 17px;
+        font-weight: 100;
+        line-height: 23px;
+        opacity: 0.8;
+    }
+    .faq {
+        height: 500px;
+    }
+    .content {
+        width: 75%;
+        margin-left: 12.5%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 70px;
+    }
+    .faq > p {
+        width: 50%;
+        margin-left: 12.5%;
+    }
+}
+@media screen and (min-width: 481px) and (max-width: 768px){
+    .navbar {
+        z-index: 999;
+    }
+    .centerNav{
+        display: none;
+    }
+    .leftNav {
+        gap: 20px;
+    }
+    .rightNav > img:nth-child(1) {
+        display: block;
+    }
+    .premium {
+        height: 600px;
+        margin-bottom: 0;
+    }
+    .part1{
+        margin-top: 0;
+    }
+    .part1 > img {
+        width: 95%;
+    }
+    .part1 > h2 {
+        width: 95%;
+        flex-wrap: wrap;
+    }
+    .part2 > button {
+        width: 40%;
+        font-weight: 550;
+    }
+    .part2 > p:nth-child(2) {
+        margin-top: 15px;
+        width: 95%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .features {
+        width: 100%;
+        height: 110%;
+        padding-top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .feature1, .feature2, .feature3{
+        width: 100%;
+        
+    }
+    .feature1 > img, .feature2 > img, .feature3 > img {
+        width: 75px;
+        height: 75px;
+    }
+    .feature1 > h2, .feature2 > h2, .feature3 > h2 {
+        font-size: 30px;
+        font-weight: 300;
+    }
+    .feature1 > p, .feature2 > p, .feature3 > p {
+        width: 90%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .bg1, .bg2, .bg3, .bg4 {
+        position: relative;
+        height: 30%;
+        background-position: center;
+    }
+    .bg1text, .bg2text, .bg3text{
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg4text {
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg1text > p, .bg2text > p, .bg3text > p, .bg4text > p {
+        width: 90%;
+        font-family: Roboto;
+        font-size: 17px;
+        font-weight: 100;
+        line-height: 23px;
+        opacity: 0.8;
+    }
+    .faq {
+        height: 55%;
+    }
+    .content {
+        width: 70%;
+        margin-left: 15%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 70px;
+    }
+    .faq > p {
+        width: 50%;
+        margin-left: 15%;
+    }
+}
+@media screen and (min-width: 769px) and (max-width: 1024px){
+    .navbar {
+        z-index: 999;
+    }
+    .centerNav{
+        display: none;
+    }
+    .leftNav {
+        gap: 20px;
+    }
+    .rightNav > img:nth-child(1) {
+        display: block;
+    }
+    .rightNav > img:nth-child(2) {
+        display: block;
+    }
+    .premium {
+        height: 600px;
+        margin-bottom: 0;
+    }
+    .part1{
+        margin-top: 0;
+    }
+    .part1 > img {
+        width: 95%;
+    }
+    .part1 > h2 {
+        width: 95%;
+        flex-wrap: wrap;
+    }
+    .part2 > button {
+        width: 35%;
+        font-weight: 550;
+    }
+    .part2 > p:nth-child(2) {
+        margin-top: 15px;
+        width: 95%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .features {
+        width: 100%;
+        height: 110%;
+        padding-top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .feature1, .feature2, .feature3{
+        width: 100%;
+        
+    }
+    .feature1 > img, .feature2 > img, .feature3 > img {
+        width: 75px;
+        height: 75px;
+    }
+    .feature1 > h2, .feature2 > h2, .feature3 > h2 {
+        font-size: 30px;
+        font-weight: 300;
+    }
+    .feature1 > p, .feature2 > p, .feature3 > p {
+        width: 90%;
+        font-size: 19px;
+        font-weight: 300;
+    }
+    .bg1, .bg2, .bg3, .bg4 {
+        position: relative;
+        height: 50%;
+        background-position: center;
+    }
+    .bg1text, .bg2text, .bg3text{
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg4text {
+        position: absolute;
+        padding-top: 0;
+        padding-left: 0;
+        left: 5%;
+        bottom: 5%;
+    }
+    .bg1text > p, .bg2text > p, .bg3text > p, .bg4text > p {
+        width: 90%;
+        font-family: Roboto;
+        font-size: 17px;
+        font-weight: 100;
+        line-height: 23px;
+        opacity: 0.8;
+    }
+    .faq {
+        height: 450px;
+    }
+    .content {
+        width: 70%;
+        margin-left: 15%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 70px;
+    }
+    .faq > p {
+        width: 50%;
+        margin-left: 15%;
+    }
+}
